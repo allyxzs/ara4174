@@ -1,0 +1,33 @@
+{
+ "n": 4174,
+ "name": "Traveling with Your Pet Guide",
+ "function": "Interactive guide to traveling with your pet with educational guidance, myths vs facts and FAQs",
+ "palette": "#60a5fa",
+ "layout": "bench",
+ "port": 41740,
+ "defaults": [
+  18.0,
+  10.0,
+  3.0,
+  4.0
+ ],
+ "result": [
+  8.0,
+  2.0,
+  18.0,
+  55.56
+ ],
+ "inputs": [
+  "Guide topics",
+  "Topics read",
+  "Topics per week",
+  "Weeks of reading"
+ ],
+ "outputs": [
+  "Topics remaining",
+  "Needed per week",
+  "Projected topics read",
+  "Read so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"22\" y=\"42\" width=\"76\" height=\"52\" rx=\"12\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"8\"/><path d=\"M44 42 v-8 a16 16 0 0 1 32 0 v8\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"8\"/><circle cx=\"60\" cy=\"68\" r=\"10\" fill=\"#60a5fa\"/></svg>"
+}
